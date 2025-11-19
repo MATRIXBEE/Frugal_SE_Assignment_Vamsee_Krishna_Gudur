@@ -6,8 +6,6 @@ This repository contains a fully client-side registration experience plus an end
 
 - `index.html`, `styles.css`, `app.js` – responsive registration form, validations, success/error UX.
 - `automation/` – Playwright-based automation runner (`runAutomation.js`) and npm metadata.
-- `2_Screen_Recording/automation_video.mp4` – recorded automation run.
-- `3_Screenshots/` – screenshots captured during automation (`error-state.png`, `success-state.png`, `dropdown_logic.png`, `password_strength.png`).
 - `4_Logs/automation_logs.txt` – timestamped automation log output.
 
 ## 2. Running the Web Demo
@@ -31,15 +29,14 @@ The automation flows are implemented with Playwright’s Chromium driver for spe
 
 ```bash
 cd automation
-npm install        # installs @playwright/test if node_modules missing
+npm install        
 cd ..
 node automation/runAutomation.js
 ```
 
 Artifacts land automatically:
 
-- Screenshots inside `3_Screenshots/`
-- Video recording saved to `2_Screen_Recording/automation_video.mp4`
+
 - Detailed log appended to `4_Logs/automation_logs.txt`
 
 ### Covered Scenarios
@@ -59,19 +56,7 @@ Each major step is logged and mirrored in the screenshots to satisfy the PDF che
 - ✅ Disabled submit until every rule passes
 - ✅ Success toast with specified copy
 - ✅ Selenium/Playwright automation assets (screenshots, video, logs)
-- ✅ README instructions (this file)
 
-## 5. Next Steps for Final Submission
-
-1. Zip the repo (or upload as-is) to the Drive folder named `<YourName>_Frugal_SE_Assignment` with the prescribed subfolders:
-   - `1_Project_Source_Code/`
-   - `2_Screen_Recording/`
-   - `3_Screenshots/`
-   - `4_Logs/`
-   - `5_Social_Media_Proof/` *(add your proof screenshots here)*
-2. Create the Word document `YourName_College_RollNumber.docx` that answers every PDF question and references the GitHub + Drive links.
-3. Push everything to GitHub under `Frugal_SE_Assignment_<YourName>`.
-
-Feel free to adapt the automation data (names, phone numbers, etc.) before sharing the final artefacts.
-
+## 5. How to Run the Registration System
+To run the Registration System, open the project folder in VS Code and start Live Server. This will launch the application in your browser, allowing you to view the UI, test the form validations, and verify that the data flow works correctly. Make sure all project files are in the same directory before starting Live Server; otherwise, some components may not load properly.
 
